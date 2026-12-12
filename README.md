@@ -1,17 +1,18 @@
 # Hi, I'm Phongsathorn (Can)
 
-I'm a Software Engineering student from Thailand, based in Denmark. I build backend systems and take them from architecture through cloud deployment, with a focus on platform engineering, DevOps, AI/ML, and event-driven services.
+I'm a Software Engineering student from Thailand, based in Denmark. I build backend systems and take them from architecture through cloud deployment, with a focus on platform engineering, DevOps, AI/ML, and event-driven services. Right now I'm a DevOps Engineer intern, where I'm also building a RAG proof of concept and evaluating it against baselines.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-cannyboiz.com-111827?style=for-the-badge&logo=googlechrome&logoColor=white)](https://cannyboiz.com/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Phongsathorn%20Sreewilai-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/phongsathorn-sreewilai-515703281/)
 
 ## Featured Projects
 
-- [VAT Catcher Mini](https://github.com/CannyBoiz/VAT-Catcher-Mini) - My first Node.js and TypeScript-focused full-stack application.
 - [ResPawn](https://github.com/CannyBoiz/ResPawn) - A deployed online pawn-shop platform built as containerized, event-driven microservices.
 - [ez-dk-citizen](https://github.com/CannyBoiz/ez-dk-citizen)- An in-progress study app to help my mom prepare for the Danish citizenship test.
 - [cannyboiz-devops-hub](https://github.com/CannyBoiz/cannyboiz-devops-hub) - My platform engineering and cloud infrastructure repository.
 - [Chess-Assistance](https://github.com/Kanku-SEP4-org/Chess-Assistance) - An IoT and ML platform for understanding how environment and habits affect chess performance.
+- [NIKKE S.P.A.C](https://cannyboiz.com/projects/nikke-spac) - An in-progress tool that predicts when rivals will attack in NIKKE's Special Arena and schedules when to check. The code is private.
+- [skills](https://github.com/CannyBoiz/skills) and [kanku-wsl-setup](https://github.com/CannyBoiz/kanku-wsl-setup) - My own agent skills for Claude Code and Antigravity, and the script that sets up my WSL dev machine.
 
 ## Languages and Tools
 
