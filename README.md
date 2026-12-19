@@ -1,16 +1,16 @@
 # Hi, I'm Phongsathorn (Can)
 
-I'm a Software Engineering student from Thailand, based in Denmark. I build backend systems and take them from architecture through cloud deployment, with a focus on platform engineering, DevOps, AI/ML, and event-driven services. Right now I'm a DevOps Engineer intern, where I'm also building a RAG proof of concept and evaluating it against baselines.
+I'm a Software Engineering student from Thailand, based in Denmark. I build backend systems and take them from architecture through cloud deployment, with a focus on platform engineering, DevOps, AI/ML, and event-driven services. Right now I'm a DevOps Engineer intern, where I'm also running a spike that tests an existing RAG system before production, comparing each layer with a simpler baseline.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-cannyboiz.com-111827?style=for-the-badge&logo=googlechrome&logoColor=white)](https://cannyboiz.com/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Phongsathorn%20Sreewilai-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/phongsathorn-sreewilai-515703281/)
 
 ## Featured Projects
 
-- [ResPawn](https://github.com/CannyBoiz/ResPawn) - A deployed online pawn-shop platform built as containerized, event-driven microservices.
+- [ResPawn](https://github.com/CannyBoiz/ResPawn) - An online pawn-shop platform built as containerized, event-driven microservices.
 - [ez-dk-citizen](https://github.com/CannyBoiz/ez-dk-citizen)- An in-progress study app to help my mom prepare for the Danish citizenship test.
 - [Izanyx](https://github.com/CannyBoiz/izanyx) - My platform engineering and cloud infrastructure repository.
-- [Chess-Assistance](https://github.com/Kanku-SEP4-org/Chess-Assistance) - An IoT and ML platform for understanding how environment and habits affect chess performance.
+- [ChessTrack](https://github.com/Kanku-SEP4-org/Chess-Assistance) - An IoT and ML platform for understanding how environment and habits affect chess performance.
 - [NIKKE S.P.A.C](https://cannyboiz.com/projects/nikke-spac) - An in-progress tool that predicts when rivals will attack in NIKKE's Special Arena and schedules when to check. The code is private.
 - [Urixel](https://github.com/CannyBoiz/urixel) and [Raphazar](https://github.com/CannyBoiz/raphazar) - My own agent skills for Claude Code and Antigravity, and the script that sets up my WSL dev machine.
 
