@@ -1,16 +1,16 @@
 # Hi, I'm Phongsathorn (Can)
 
-I'm a Software Engineering student from Thailand, based in Denmark. I build backend systems and take them from architecture through cloud deployment, with a focus on platform engineering, DevOps, AI/ML, and event-driven services. Right now I'm a DevOps Engineer intern, where I'm also building a RAG proof of concept and evaluating it against baselines.
+I'm a Software Engineering student from Thailand, based in Denmark. I build backend systems and take them from architecture through cloud deployment, with a focus on platform engineering, DevOps, AI/ML, and event-driven services. Right now I'm a DevOps Engineer intern, where I'm also running a spike that tests an existing RAG system before production, comparing each layer with a simpler baseline.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-cannyboiz.com-111827?style=for-the-badge&logo=googlechrome&logoColor=white)](https://cannyboiz.com/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Phongsathorn%20Sreewilai-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/phongsathorn-sreewilai-515703281/)
 
 ## Featured Projects
 
-- [ResPawn](https://github.com/CannyBoiz/ResPawn) - A deployed online pawn-shop platform built as containerized, event-driven microservices.
+- [ResPawn](https://github.com/CannyBoiz/ResPawn) - An online pawn-shop platform built as containerized, event-driven microservices. It began as a SEP3 team project that I led, then I carried it on alone.
 - [ez-dk-citizen](https://github.com/CannyBoiz/ez-dk-citizen)- An in-progress study app to help my mom prepare for the Danish citizenship test.
 - [Izanyx](https://github.com/CannyBoiz/izanyx) - My platform engineering and cloud infrastructure repository.
-- [Chess-Assistance](https://github.com/Kanku-SEP4-org/Chess-Assistance) - An IoT and ML platform for understanding how environment and habits affect chess performance.
+- [ChessTrack](https://github.com/Kanku-SEP4-org/Chess-Assistance) - An IoT and ML platform for understanding how environment and habits affect chess performance. I was Product Owner of the 13-person team.
 - [NIKKE S.P.A.C](https://cannyboiz.com/projects/nikke-spac) - An in-progress tool that predicts when rivals will attack in NIKKE's Special Arena and schedules when to check. The code is private.
 - [Urixel](https://github.com/CannyBoiz/urixel) and [Raphazar](https://github.com/CannyBoiz/raphazar) - My own agent skills for Claude Code and Antigravity, and the script that sets up my WSL dev machine.
 
@@ -37,12 +37,12 @@ I'm a Software Engineering student from Thailand, based in Denmark. I build back
 
 ### DevOps, Cloud & Platform
 
-![Docker](https://img.shields.io/badge/Docker-086BBA?style=for-the-badge&logo=docker&logoColor=white) ![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white) ![Ansible](https://img.shields.io/badge/Ansible-B30000?style=for-the-badge&logo=ansible&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge) ![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-1654A4?style=for-the-badge&logo=githubactions&logoColor=white) ![GitLab](https://img.shields.io/badge/GitLab-C65318?style=for-the-badge&logo=gitlab&logoColor=white) ![TeamCity (Kotlin DSL)](https://img.shields.io/badge/TeamCity_%28Kotlin_DSL%29-000000?style=for-the-badge&logo=teamcity&logoColor=white) ![Debian](https://img.shields.io/badge/Debian-A81D33?style=for-the-badge&logo=debian&logoColor=white) ![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-086BBA?style=for-the-badge&logo=docker&logoColor=white) ![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white) ![Ansible](https://img.shields.io/badge/Ansible-B30000?style=for-the-badge&logo=ansible&logoColor=white) ![SOPS](https://img.shields.io/badge/SOPS-4B5563?style=for-the-badge) ![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge) ![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-1654A4?style=for-the-badge&logo=githubactions&logoColor=white) ![GitLab](https://img.shields.io/badge/GitLab-C65318?style=for-the-badge&logo=gitlab&logoColor=white) ![Azure DevOps](https://img.shields.io/badge/Azure_DevOps-0B5CAD?style=for-the-badge) ![TeamCity (Kotlin DSL)](https://img.shields.io/badge/TeamCity_%28Kotlin_DSL%29-000000?style=for-the-badge&logo=teamcity&logoColor=white) ![Debian](https://img.shields.io/badge/Debian-A81D33?style=for-the-badge&logo=debian&logoColor=white) ![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)
 
 ### AI / ML & Data
 
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=black) ![Keras](https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=black) ![Keras](https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white) ![Microsoft Foundry](https://img.shields.io/badge/Microsoft_Foundry-0B5CAD?style=for-the-badge)
 
 ### Engineering & Collaboration
 
