@@ -7,10 +7,10 @@ I'm a Software Engineering student from Thailand, based in Denmark. I build back
 
 ## Featured Projects
 
-- [ResPawn](https://github.com/CannyBoiz/ResPawn) - An online pawn-shop platform built as containerized, event-driven microservices.
+- [ResPawn](https://github.com/CannyBoiz/ResPawn) - An online pawn-shop platform built as containerized, event-driven microservices. It began as a SEP3 team project that I led, then I carried it on alone.
 - [ez-dk-citizen](https://github.com/CannyBoiz/ez-dk-citizen)- An in-progress study app to help my mom prepare for the Danish citizenship test.
 - [Izanyx](https://github.com/CannyBoiz/izanyx) - My platform engineering and cloud infrastructure repository.
-- [ChessTrack](https://github.com/Kanku-SEP4-org/Chess-Assistance) - An IoT and ML platform for understanding how environment and habits affect chess performance.
+- [ChessTrack](https://github.com/Kanku-SEP4-org/Chess-Assistance) - An IoT and ML platform for understanding how environment and habits affect chess performance. I was Product Owner of the 13-person team.
 - [NIKKE S.P.A.C](https://cannyboiz.com/projects/nikke-spac) - An in-progress tool that predicts when rivals will attack in NIKKE's Special Arena and schedules when to check. The code is private.
 - [Urixel](https://github.com/CannyBoiz/urixel) and [Raphazar](https://github.com/CannyBoiz/raphazar) - My own agent skills for Claude Code and Antigravity, and the script that sets up my WSL dev machine.
 
