@@ -1,0 +1,37 @@
+name: Update top languages card
+
+on:
+  schedule:
+    - cron: "17 3 * * *"
+  workflow_dispatch:
+  push:
+    paths:
+      - .github/workflows/top-langs.yml
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      # Pinned because this third-party action receives a token that can see a private repo.
+      - uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2.1.1
+        with:
+          card: top-langs
+          options: username=CannyBoiz&layout=compact&hide=HTML,CSS&theme=transparent&hide_border=true
+          path: profile/top-langs.svg
+          token: ${{ secrets.TOP_LANGS_TOKEN }}
+          core_version: 2.3.1
+          fail_on_error: true
+
+      - name: Commit the card if it changed
+        run: |
+          git add profile/top-langs.svg
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update top languages card"
+          git push
