@@ -1,58 +1,41 @@
-# Hi, I'm Phongsathorn (Can)
+# Hi, I'm Can
 
-I'm a Software Engineering student from Thailand, based in Denmark. I build backend systems and take them from architecture through cloud deployment, with a focus on platform engineering, DevOps, AI/ML, and event-driven services. Right now I'm a DevOps Engineer intern, where I'm also running a spike that tests an existing RAG system before production, comparing each layer with a simpler baseline.
+I'm Phongsathorn Sreewilai, a software engineering student from Thailand now living in Denmark. I build backend systems and the infrastructure they run on.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-cannyboiz.com-111827?style=for-the-badge&logo=googlechrome&logoColor=white)](https://cannyboiz.com/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Phongsathorn%20Sreewilai-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/phongsathorn-sreewilai-515703281/)
+As a DevOps intern, I'm testing a retrieval-augmented generation (RAG) system before launch. I compare each layer with a simpler baseline to see what it adds.
 
-## Featured Projects
+[Portfolio](https://cannyboiz.com/)
 
-- [ResPawn](https://github.com/CannyBoiz/ResPawn) - An online pawn-shop platform built as containerized, event-driven microservices. It began as a SEP3 team project that I led, then I carried it on alone.
-- [ez-dk-citizen](https://github.com/CannyBoiz/ez-dk-citizen)- An in-progress study app to help my mom prepare for the Danish citizenship test.
-- [Izanyx](https://github.com/CannyBoiz/izanyx) - My platform engineering and cloud infrastructure repository.
-- [ChessTrack](https://github.com/Kanku-SEP4-org/Chess-Assistance) - An IoT and ML platform for understanding how environment and habits affect chess performance. I was Product Owner of the 13-person team.
-- [NIKKE S.P.A.C](https://cannyboiz.com/projects/nikke-spac) - An in-progress tool that predicts when rivals will attack in NIKKE's Special Arena and schedules when to check. The code is private.
-- [Urixel](https://github.com/CannyBoiz/urixel) and [Raphazar](https://github.com/CannyBoiz/raphazar) - My own agent skills for Claude Code and Antigravity, and the script that sets up my WSL dev machine.
+## Featured projects
 
-## Languages and Tools
+**[ResPawn](https://github.com/CannyBoiz/ResPawn)**<br>I led the team that built this online pawn shop. Later, I moved the services to Docker and added RabbitMQ on my own.
 
-### Programming Languages
+**[ez-dk-citizen](https://cannyboiz.com/projects/ez-dk-citizen/)**<br>I'm building this app so my mom can listen to lessons in Thai while she studies for the Danish citizenship test.
 
-![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge) ![Java](https://img.shields.io/badge/Java-007396?style=for-the-badge) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge)
+**[Izanyx](https://github.com/CannyBoiz/izanyx)**<br>I use Terraform to set up my infrastructure on Hetzner and AWS. With Ansible, I roll out my Caddy gateway one server at a time.
 
-### Application Development
+### Other projects
 
-![.NET / ASP.NET Core](https://img.shields.io/badge/.NET_%2F_ASP.NET_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white) ![Spring Boot](https://img.shields.io/badge/Spring_Boot-2D6A00?style=for-the-badge&logo=springboot&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-2F7D32?style=for-the-badge&logo=nodedotjs&logoColor=white) ![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-303030?style=for-the-badge&logo=express&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB) ![FastAPI](https://img.shields.io/badge/FastAPI-00695C?style=for-the-badge&logo=fastapi&logoColor=white) ![HonoJS](https://img.shields.io/badge/HonoJS-A44600?style=for-the-badge&logo=hono&logoColor=white) ![Zod](https://img.shields.io/badge/Zod-3E67B1?style=for-the-badge&logo=zod&logoColor=white)
+- [ChessTrack](https://github.com/Kanku-SEP4-org/Chess-Assistance) — I was product owner on a 13-person team using sensors and machine learning to study chess performance.
+- [NIKKE S.P.A.C](https://cannyboiz.com/projects/nikke-spac/) — I'm building a tool to predict rival attacks in NIKKE's Special Arena and suggest when to check in.
+- [Urixel](https://github.com/CannyBoiz/urixel) — I wrote these skills to share my coding and evaluation rules across Codex, Claude Code and Antigravity.
+- [Raphazar](https://github.com/CannyBoiz/raphazar) — The script and Ansible playbook I use to set up my WSL development environment from scratch.
 
-**APIs & Integration**
+## Languages and tools
 
-![REST](https://img.shields.io/badge/REST-4B5563?style=for-the-badge) ![gRPC](https://img.shields.io/badge/gRPC-244C5A?style=for-the-badge)
+- **Languages** · C#, Java, TypeScript, JavaScript, Python, Bash, SQL
+- **Backend** · .NET / ASP.NET Core, Spring Boot, Node.js, NestJS, Hono, FastAPI, REST, gRPC
+- **Infrastructure** · Docker, Terraform, Ansible, AWS, Azure, GitHub Actions
+- **Data and messaging** · PostgreSQL, SQLite, RabbitMQ, Kafka, Drizzle ORM
+- **AI and ML** · scikit-learn, Keras, TensorFlow, Microsoft Foundry
 
-### Data & Messaging
+<details>
+<summary>More tools</summary>
 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white) ![RabbitMQ](https://img.shields.io/badge/RabbitMQ-9C3B00?style=for-the-badge&logo=rabbitmq&logoColor=white)
-![Kafka](https://img.shields.io/badge/Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white) ![Drizzle ORM](https://img.shields.io/badge/Drizzle_ORM-C5F74F?style=for-the-badge&logo=drizzle&logoColor=black)
+- **Application development** · Express, React, Zod, Vitest
+- **Systems and delivery** · Debian, Ubuntu, SOPS, GitLab, Azure DevOps, TeamCity (Kotlin DSL)
+- **Collaboration** · Git, Gerrit, Jira, UML
 
-### DevOps, Cloud & Platform
+</details>
 
-![Docker](https://img.shields.io/badge/Docker-086BBA?style=for-the-badge&logo=docker&logoColor=white) ![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white) ![Ansible](https://img.shields.io/badge/Ansible-B30000?style=for-the-badge&logo=ansible&logoColor=white) ![SOPS](https://img.shields.io/badge/SOPS-4B5563?style=for-the-badge) ![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge) ![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-1654A4?style=for-the-badge&logo=githubactions&logoColor=white) ![GitLab](https://img.shields.io/badge/GitLab-C65318?style=for-the-badge&logo=gitlab&logoColor=white) ![Azure DevOps](https://img.shields.io/badge/Azure_DevOps-0B5CAD?style=for-the-badge) ![TeamCity (Kotlin DSL)](https://img.shields.io/badge/TeamCity_%28Kotlin_DSL%29-000000?style=for-the-badge&logo=teamcity&logoColor=white) ![Debian](https://img.shields.io/badge/Debian-A81D33?style=for-the-badge&logo=debian&logoColor=white) ![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)
-
-### AI / ML & Data
-
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=black) ![Keras](https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white) ![Microsoft Foundry](https://img.shields.io/badge/Microsoft_Foundry-0B5CAD?style=for-the-badge)
-
-### Engineering & Collaboration
-
-![Git](https://img.shields.io/badge/Git-9E2B1D?style=for-the-badge&logo=git&logoColor=white) ![Gerrit](https://img.shields.io/badge/Gerrit-282828?style=for-the-badge&logo=gerrit&logoColor=white) ![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white) ![UML](https://img.shields.io/badge/UML-4B5563?style=for-the-badge) ![Vitest](https://img.shields.io/badge/Vitest-456A12?style=for-the-badge&logo=vitest&logoColor=white)
-
-## GitHub Stats
-
-<p>
-  <img src="https://github-stats-extended.vercel.app/api?username=CannyBoiz&show_icons=true&theme=transparent&hide_border=true" alt="Phongsathorn's GitHub statistics" height="180" />
-  <img src="./profile/top-langs.svg" alt="Phongsathorn's top languages" height="180" />
-</p>
-
-<img src="https://streak-stats.demolab.com?user=CannyBoiz&theme=transparent&hide_border=true" alt="Phongsathorn's GitHub contribution streak" />
+![Phongsathorn's most used languages](./profile/top-langs.svg)
