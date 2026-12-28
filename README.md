@@ -4,7 +4,7 @@ I'm Phongsathorn Sreewilai, a software engineering student from Thailand now liv
 
 As a DevOps intern, I'm testing a retrieval-augmented generation (RAG) system before launch. I compare each layer with a simpler baseline to see what it adds.
 
-[Portfolio](https://cannyboiz.com/) · [LinkedIn](https://www.linkedin.com/in/phongsathorn-sreewilai-515703281/)
+[Portfolio](https://cannyboiz.com/)
 
 ## Featured projects
 
