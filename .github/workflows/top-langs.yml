@@ -7,6 +7,7 @@ on:
   push:
     paths:
       - .github/workflows/top-langs.yml
+      - .github/scripts/sync-top-langs-readme.py
 
 permissions:
   contents: write
@@ -18,18 +19,32 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
       # Pinned because this third-party action receives a token that can see a private repo.
-      - uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2.1.1
+      - name: Generate light language card
+        uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2.1.1
         with:
           card: top-langs
-          options: username=CannyBoiz&layout=compact&hide=HTML,CSS&theme=transparent&hide_border=true
-          path: profile/top-langs.svg
+          options: username=CannyBoiz&layout=compact&hide=HTML,CSS&theme=transparent&hide_border=true&title_color=0969da&text_color=1f2328
+          path: profile/top-langs-light.svg
           token: ${{ secrets.TOP_LANGS_TOKEN }}
           core_version: 2.3.1
           fail_on_error: true
 
-      - name: Commit the card if it changed
+      - name: Generate dark language card
+        uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2.1.1
+        with:
+          card: top-langs
+          options: username=CannyBoiz&layout=compact&hide=HTML,CSS&theme=transparent&hide_border=true&title_color=79c0ff&text_color=e6edf3
+          path: profile/top-langs-dark.svg
+          token: ${{ secrets.TOP_LANGS_TOKEN }}
+          core_version: 2.3.1
+          fail_on_error: true
+
+      - name: Sync accessible language breakdown in README
+        run: python3 .github/scripts/sync-top-langs-readme.py
+
+      - name: Commit the cards and README if changed
         run: |
-          git add profile/top-langs.svg
+          git add profile/top-langs-light.svg profile/top-langs-dark.svg README.md
           git diff --cached --quiet && exit 0
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
