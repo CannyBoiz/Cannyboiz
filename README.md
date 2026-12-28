@@ -38,4 +38,24 @@ As a DevOps intern, I'm testing a retrieval-augmented generation (RAG) system be
 
 </details>
 
-![Phongsathorn's most used languages](./profile/top-langs.svg)
+<!-- top-langs:start -->
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile/top-langs-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./profile/top-langs-light.svg" />
+    <img alt="Most used languages: Java 33.86%, TypeScript 29.91%, C# 16.47%, JavaScript 11.59%, Python 6.78%, Shell 1.38%" src="./profile/top-langs-light.svg" />
+  </picture>
+</p>
+
+<details>
+<summary>Most used languages as text</summary>
+
+- Java: 33.86%
+- TypeScript: 29.91%
+- C#: 16.47%
+- JavaScript: 11.59%
+- Python: 6.78%
+- Shell: 1.38%
+
+</details>
+<!-- top-langs:end -->
