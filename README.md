@@ -1,6 +1,6 @@
 # Hi, I'm Can
 
-I'm Phongsathorn Sreewilai, a software engineering student from Thailand based in Denmark. I build backend systems and the infrastructure they run on.
+I'm Phongsathorn Sreewilai, a software engineering student from Thailand now living in Denmark. I build backend systems and the infrastructure they run on.
 
 As a DevOps intern, I'm testing a retrieval-augmented generation (RAG) system before launch. I compare each layer with a simpler baseline to see what it adds.
 
@@ -8,18 +8,18 @@ As a DevOps intern, I'm testing a retrieval-augmented generation (RAG) system be
 
 ## Featured projects
 
-**[ResPawn](https://github.com/CannyBoiz/ResPawn)**<br>I led the team that built this online pawn shop. Working solo, I moved its services to Docker and added RabbitMQ.
+**[ResPawn](https://github.com/CannyBoiz/ResPawn)**<br>I led the team that built this online pawn shop. Later, I moved the services to Docker and added RabbitMQ on my own.
 
-**[ez-dk-citizen](https://cannyboiz.com/projects/ez-dk-citizen/)**<br>I'm building this app to help my mom study for the Danish citizenship test with audio lessons in Thai.
+**[ez-dk-citizen](https://cannyboiz.com/projects/ez-dk-citizen/)**<br>I'm building this app so my mom can listen to lessons in Thai while she studies for the Danish citizenship test.
 
-**[Izanyx](https://github.com/CannyBoiz/izanyx)**<br>Terraform provisions my Hetzner and AWS resources. Ansible deploys my Caddy gateway one server at a time.
+**[Izanyx](https://github.com/CannyBoiz/izanyx)**<br>I use Terraform to set up my infrastructure on Hetzner and AWS. With Ansible, I roll out my Caddy gateway one server at a time.
 
 ### Other projects
 
 - [ChessTrack](https://github.com/Kanku-SEP4-org/Chess-Assistance) — I was product owner on a 13-person team using sensors and machine learning to study chess performance.
 - [NIKKE S.P.A.C](https://cannyboiz.com/projects/nikke-spac/) — I'm building a tool to predict rival attacks in NIKKE's Special Arena and suggest when to check in.
-- [Urixel](https://github.com/CannyBoiz/urixel) — Agent skills that teach Codex, Claude Code and Antigravity my coding and evaluation practices.
-- [Raphazar](https://github.com/CannyBoiz/raphazar) — My setup script and Ansible playbook for rebuilding my WSL development environment.
+- [Urixel](https://github.com/CannyBoiz/urixel) — I wrote these skills to share my coding and evaluation rules across Codex, Claude Code and Antigravity.
+- [Raphazar](https://github.com/CannyBoiz/raphazar) — The script and Ansible playbook I use to set up my WSL development environment from scratch.
 
 ## Languages and tools
 
