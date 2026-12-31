@@ -43,19 +43,19 @@ As a DevOps intern, I'm testing a retrieval-augmented generation (RAG) system be
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./profile/top-langs-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./profile/top-langs-light.svg" />
-    <img alt="Most used languages: Java 33.86%, TypeScript 29.91%, C# 16.47%, JavaScript 11.59%, Python 6.78%, Shell 1.38%" src="./profile/top-langs-light.svg" />
+    <img alt="Most used languages: Java 33.25%, TypeScript 29.37%, C# 16.17%, JavaScript 11.38%, Python 8.47%, Shell 1.36%" src="./profile/top-langs-light.svg" />
   </picture>
 </p>
 
 <details>
 <summary>Most used languages as text</summary>
 
-- Java: 33.86%
-- TypeScript: 29.91%
-- C#: 16.47%
-- JavaScript: 11.59%
-- Python: 6.78%
-- Shell: 1.38%
+- Java: 33.25%
+- TypeScript: 29.37%
+- C#: 16.17%
+- JavaScript: 11.38%
+- Python: 8.47%
+- Shell: 1.36%
 
 </details>
 <!-- top-langs:end -->
